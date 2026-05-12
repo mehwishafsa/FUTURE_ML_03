@@ -1,0 +1,27 @@
+{
+  "all_skills": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "go", "rust",
+    "swift", "kotlin", "php", "ruby", "scala", "r", "matlab",
+    "machine learning", "deep learning", "nlp", "natural language processing",
+    "computer vision", "data science", "data analysis", "statistical analysis",
+    "scikit-learn", "tensorflow", "pytorch", "keras", "xgboost",
+    "pandas", "numpy", "scipy", "matplotlib", "seaborn", "plotly",
+    "aws", "azure", "gcp", "docker", "kubernetes", "terraform", "ansible",
+    "ci/cd", "jenkins", "github actions", "linux", "bash",
+    "sql", "mysql", "postgresql", "mongodb", "redis", "elasticsearch",
+    "sqlite", "oracle", "cassandra",
+    "react", "angular", "vue", "nodejs", "express", "django", "flask",
+    "fastapi", "rest api", "graphql", "html", "css",
+    "git", "github", "jira", "confluence", "tableau", "power bi", "excel",
+    "spark", "hadoop", "airflow", "kafka",
+    "agile", "scrum", "project management", "communication", "leadership"
+  ],
+  "categories": {
+    "programming": ["python", "java", "javascript", "typescript", "c++", "c#", "go", "rust"],
+    "data_science": ["machine learning", "deep learning", "nlp", "data science", "scikit-learn", "tensorflow", "pytorch"],
+    "cloud": ["aws", "azure", "gcp", "docker", "kubernetes"],
+    "databases": ["sql", "mysql", "postgresql", "mongodb", "redis"],
+    "web": ["react", "angular", "nodejs", "django", "flask", "rest api"],
+    "tools": ["git", "jira", "tableau", "power bi", "excel"]
+  }
+}
